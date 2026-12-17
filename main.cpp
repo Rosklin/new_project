@@ -1,15 +1,5 @@
 #include "bits/stdc++.h"
 
-#define epsilon 1e-07
-#define pi 2 * acos(0.0);
-#define mod 1000000007   // 1e9+7
-#define debug true
-#define cerr if(debug) cerr
-#define watch(x) cerr << #x << " = " << x << endl;
-
-#define inf std::numeric_limits<ll>().max()
-
-
 using namespace std;
 
 typedef long long ll;
