@@ -1,6 +1,5 @@
 #include "bits/stdc++.h"
 
-#define start ios::sync_with_stdio(false); cin.tie(NULL); cout.tie(NULL); cout.precision(20); 
 #define epsilon 1e-07
 #define pi 2 * acos(0.0);
 #define mod 1000000007   // 1e9+7
@@ -17,7 +16,6 @@ typedef long long ll;
 typedef unsigned long long ull;
 
 int main() {
-	start;
 	int t;
 	cin >> t;
 	while (t--) {
